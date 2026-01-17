@@ -1,0 +1,66 @@
+# ====================
+# Version Control
+# ====================
+.git/
+.gitignore
+README.md
+
+# ====================
+# Environment Files
+# ====================
+.env*
+!.env.example
+
+# ====================
+# Frontend Build Artifacts
+# ====================
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+**/.cache/
+
+# ====================
+# Backend Python Artifacts
+# ====================
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.coverage
+**/coverage.xml
+
+# ====================
+# IDE & Editor Files
+# ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ====================
+# OS Generated Files
+# ====================
+**/.DS_Store
+ehthumbs.db
+Thumbs.db
+*~
+
+# ====================
+# Docker Related
+# ====================
+docker-compose*.yml
+Dockerfile*
+.dockerignore
+
+# ====================
+# Temporary Files
+# ====================
+*.tmp
+*.temp
+*.log

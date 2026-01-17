@@ -1,0 +1,79 @@
+# ====================
+# Docker & Deployment
+# ====================
+# Docker volumes data (will be recreated on startup)
+**/db_data/
+
+# ====================
+# Frontend (Node.js/Vite)
+# ====================
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/build/
+
+# Environment variables
+**/.env
+# **/.env.*
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# Vite cache
+**/.vite/
+
+# General cache
+**/.cache/
+
+# Coverage reports
+**/.coverage
+**/coverage.xml
+
+# ====================
+# Backend (Python/FastAPI)
+# ====================
+# Virtual environments
+**/.venv/
+
+# Python bytecode
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Test cache
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+
+# ====================
+# IDE & Editors
+# ====================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ====================
+# OS Generated Files
+# ====================
+# macOS
+**/.DS_Store
+
+# Windows
+ehthumbs.db
+Thumbs.db
+
+# Linux
+*~
+
+# ====================
+# Temporary Files
+# ====================
+*.tmp
+*.temp
